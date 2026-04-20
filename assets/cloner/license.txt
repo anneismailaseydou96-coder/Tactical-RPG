@@ -1,0 +1,8 @@
+Model Information:
+* title:	Castle
+* source:	https://sketchfab.com/3d-models/castle-ae3bc2208bb3434bbcef905fb8692c2b
+* author:	katydid (https://sketchfab.com/Katydid.)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works

@@ -1,0 +1,8 @@
+Model Information:
+* title:	Low poly sand castle
+* source:	https://sketchfab.com/3d-models/low-poly-sand-castle-b0fb3f4ec6d643b9b468cc7724b17f85
+* author:	assetfactory (https://sketchfab.com/assetfactory)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works

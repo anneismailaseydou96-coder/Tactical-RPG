@@ -1,0 +1,8 @@
+Model Information:
+* title:	Hyrule Castle
+* source:	https://sketchfab.com/3d-models/hyrule-castle-62946d3bacc54b2ca0a8c86449ac4af5
+* author:	Tigerar1 (https://sketchfab.com/allanromanreyes)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works
